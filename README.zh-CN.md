@@ -1,5 +1,7 @@
 # EMT Physics 物理探索网站
 
+**在线访问：** https://emt-q.github.io/EMT-Physics/ · [English](README.md)
+
 ## 项目简介
 EMT Physics 是一个面向物理初学者的交互式学习平台，致力于为更多学习者提供平等的物理教育机会。平台通过AI图像识别技术自动分析物理题目关键词，精准匹配对应的PhET交互式物理仿真实验；内置「艾萨克牛顿爵士」AI 学习助手，随时解答物理疑问，让抽象的物理概念变得直观可感。
 
@@ -21,8 +23,8 @@ EMT-Physics/
 │   ├── chat.js           # AI 学习助手「艾萨克牛顿爵士」
 │   ├── ui.js             # Toast / 导航滚动 / 页脚年份
 │   └── main.js           # 应用入口（模块初始化）
-├── README（中文）.md     # 中文说明文档
-└── README(English).md    # English Documentation
+├── README.zh-CN.md      # 中文说明文档
+└── README.md            # English Documentation
 ```
 
 ## 核心功能

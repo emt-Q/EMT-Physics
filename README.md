@@ -1,5 +1,7 @@
 # EMT Physics – Physics Exploration Platform
 
+**Live site:** https://emt-q.github.io/EMT-Physics/ · [中文说明](README.zh-CN.md)
+
 ## Project Overview
 
 EMT Physics is an interactive learning platform designed for beginners in physics, committed to providing equitable access to physics education for learners worldwide. By leveraging AI-powered image recognition, the platform automatically analyzes keywords from physics problems and accurately matches them with corresponding PhET interactive simulations. A built-in AI learning assistant, **Sir Isaac Newton**, answers physics questions any time, transforming abstract physics concepts into intuitive, hands-on learning experiences.
@@ -23,8 +25,8 @@ EMT-Physics/
 │   ├── chat.js           # AI assistant "Sir Isaac Newton"
 │   ├── ui.js             # Toast / nav scrolling / footer year
 │   └── main.js           # App entry (module initialization)
-├── README（中文）.md     # Chinese documentation
-└── README(English).md    # English documentation
+├── README.zh-CN.md      # Chinese documentation
+└── README.md            # English documentation
 ```
 
 ## Key Features
